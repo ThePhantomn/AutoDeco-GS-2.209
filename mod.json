@@ -1,0 +1,34 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "tuusuario.autodeco",
+	"name": "AutoDeco",
+	"version": "v1.0.0",
+	"developer": "TuUsuario",
+	"description": "Decora estructuras en el editor: bordes, relleno, glow y detalles por capas.",
+	"tags": ["editor"],
+	"dependencies": {
+		"geode.node-ids": ">=v1.25.1"
+	},
+	"settings": {
+		"marker-group": {
+			"type": "int",
+			"name": "Grupo marcador",
+			"description": "Grupo que identifica la deco de AutoDeco. Usa uno que tu nivel no use: todo objeto con este grupo se considera deco. Si lo cambias, la deco anterior deja de reconocerse.",
+			"default": 9999,
+			"min": 1,
+			"max": 9999
+		},
+		"include-decoration-blocks": {
+			"type": "bool",
+			"name": "Decorar bloques no sólidos",
+			"description": "También tratar como estructura los objetos decorativos de 30x30 o más que estén seleccionados.",
+			"default": false
+		}
+	}
+}
